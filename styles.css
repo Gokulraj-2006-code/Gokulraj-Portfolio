@@ -32,3 +32,13 @@ h2{font-size:clamp(34px,4vw,52px);letter-spacing:-2px}
 footer{max-width:1160px;margin:auto;padding:25px 6%;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#718095;font-size:10px}
 @media(max-width:850px){.nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--surface);padding:20px 6%;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-toggle{display:block}.hero,.split{grid-template-columns:1fr}.hero{padding-top:55px}.hero-card{min-height:330px}.skill-grid{grid-template-columns:1fr 1fr}.project-list{grid-template-columns:1fr}.section{padding-top:75px;padding-bottom:75px}}
 @media(max-width:560px){h1{letter-spacing:-2px}.quick-stats{gap:18px}.skill-grid,.school-grid{grid-template-columns:1fr}.education-card{align-items:flex-start;gap:25px;flex-direction:column}.contact-box{padding:35px 25px}.timeline-item{grid-template-columns:1fr;gap:8px}.project-card h3{margin-top:45px}footer{flex-direction:column;gap:8px}}
+
+
+/* Group projects */
+.group-project-card{display:flex;flex-direction:column;align-items:flex-start}
+.group-project-card h3{margin:48px 0 14px}
+.group-project-card p{max-width:680px}
+.project-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px}
+.project-links a{font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+.project-links a:hover{text-decoration:underline}
+@media(max-width:560px){.project-links{gap:14px}.group-project-card h3{font-size:25px}}
